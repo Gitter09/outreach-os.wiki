@@ -679,7 +679,3 @@ Before writing any code, run through this checklist:
 ### Phase 3 — Scaling & Polish
 - Team/multi-user collaboration
 - Mobile client (Tauri for iOS/Android)
-
----
-
-*OutreachOS · All Rights Reserved · [License](https://github.com/Gitter09/outreach-os/wiki/License) · [github.com/Gitter09/outreach-os](https://github.com/Gitter09/outreach-os)*
