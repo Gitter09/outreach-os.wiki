@@ -4,4 +4,4 @@
 
 **OutreachOS** · Privacy-first personal CRM · Built with Tauri 2 + Rust + React · [github.com/Gitter09/outreach-os](https://github.com/Gitter09/outreach-os)
 
-Copyright © 2026 OutreachOS · All Rights Reserved · Proprietary License · Not for commercial use
+Copyright © 2026 OutreachOS · All Rights Reserved · [Proprietary License](https://github.com/Gitter09/outreach-os/wiki/License) · Not for commercial use
