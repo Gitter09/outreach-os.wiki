@@ -542,7 +542,7 @@ Managed via GitHub Actions at `Gitter09/outreach-os`.
 git tag v0.x.x && git push origin v0.x.x
 ```
 
-Current version: **v0.1.2** · Latest release: `v0.1.1`
+Current version: **v0.1.3** · Latest release: `v0.1.3`
 
 ---
 
@@ -682,4 +682,4 @@ Before writing any code, run through this checklist:
 
 ---
 
-*OutreachOS · All Rights Reserved · [License](https://github.com/Gitter09/outreach-os) · [github.com/Gitter09/outreach-os](https://github.com/Gitter09/outreach-os)*
+*OutreachOS · All Rights Reserved · [License](https://github.com/Gitter09/outreach-os/wiki/License) · [github.com/Gitter09/outreach-os](https://github.com/Gitter09/outreach-os)*
