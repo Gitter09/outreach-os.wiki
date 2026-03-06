@@ -682,4 +682,4 @@ Before writing any code, run through this checklist:
 
 ---
 
-*OutreachOS · MIT License · [github.com/Gitter09/outreach-os](https://github.com/Gitter09/outreach-os)*
+*OutreachOS · All Rights Reserved · [License](https://github.com/Gitter09/outreach-os) · [github.com/Gitter09/outreach-os](https://github.com/Gitter09/outreach-os)*
