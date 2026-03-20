@@ -31,7 +31,7 @@ This wiki is for developers who want to understand how OutreachOS is built, cont
  
 ## Why This Exists
  
-Streak's free trial expired. I didn't want to pay ₹3000/month for features I knew I could build. So I built them.
+Streak's free trial expired. I didn't want to pay for features I knew I could build. So I built them.
  
 OutreachOS is a privacy-first, offline-capable personal CRM for students and professionals doing systematic relationship outreach — job searches, VC research, professional networking. All data lives on your machine in an encrypted SQLite database. No cloud. No telemetry. No subscription.
  
